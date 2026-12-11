@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f41f8a989f48055769a5a8cccceb2460276b5215e91dc71a112a323f717fef64 -->
+<!-- phil-dev source-sha256=7ce9afc608a6b0757c6d3bd1655c3df50b4f326e00cafb1e4d9e68495dc0d4a5 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `tilttek/accessible-dice` sont consignés dans 
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.7-alpha - 2026-12-11
 
-La prochaine version est la 0.1.6-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/stimulus-bundle`), pour son durcissement des requêtes auxquelles les composants
+  répondent ; les versions antérieures ne sont plus acceptées.
+
+## 0.1.6-alpha - 2026-12-01
 
 ### Modifié
 
